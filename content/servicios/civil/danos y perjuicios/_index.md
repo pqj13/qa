@@ -26,7 +26,7 @@ Estas reclamaciones buscan obtener compensación económica por daños causados 
 
 Resulta fundamental acreditar el hecho causante, el daño sufrido y la relación directa de causalidad entre ambos. Para ello se utilizan informes médicos, valoraciones periciales, atestados, fotografías o cualquier prueba relevante. En muchos casos se negocia primero con aseguradoras, y únicamente si no hay acuerdo se acude a la vía judicial.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

@@ -26,7 +26,7 @@ Las medidas de apoyo judicial constituyen el conjunto de mecanismos establecidos
 
 Estas medidas pueden adoptar distintas formas: apoyo puntual para determinados actos, asistencia continuada, salvaguardas que eviten abusos o incluso figuras como la curatela representativa cuando resulte imprescindible. En todos los casos, el procedimiento judicial persigue asegurar una protección proporcionada, adaptada a las circunstancias y necesidades de la persona y revisable con el tiempo.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

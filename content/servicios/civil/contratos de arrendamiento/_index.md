@@ -27,7 +27,7 @@ Los contratos de arrendamiento urbano son acuerdos jurídicos que regulan la ces
 Asimismo, un contrato bien elaborado no solo protege frente a impagos o incumplimientos, sino que aporta seguridad jurídica tanto a arrendadores como a arrendatarios. Cada situación requiere una configuración distinta: arrendamientos de vivienda, de temporada, para uso distinto de vivienda, cesiones, subarriendos o contratos mixtos. Analizar correctamente la situación previa y anticipar posibles controversias es clave para preservar los intereses de las partes.
 
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

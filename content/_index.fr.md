@@ -41,35 +41,35 @@ Assistance et intervention dans tous types de procédures pénales et défense f
 
 Assistance à la personne détenue dans les locaux de police et devant le juge de permanence.
 
-[Plus d'informations →](servicios)
+[Plus d'informations →](/servicios/penal)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Famille" text="Divorces, mesures concernant les enfants mineurs, pension alimentaire, etc." >}}
 ### Droit de la famille
 
 Conseils et défense dans les affaires familiales : divorces, adoption de mesures concernant les enfants mineurs, pension alimentaire, etc.
 
-[Plus d'informations →](servicios)
+[Plus d'informations →](/servicios/familia)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Civil" text="Successions, baux, expulsions, réclamations de sommes, etc." >}}
 ### Droit civil
 
 Conseils et défense dans d'autres affaires civiles : successions, baux, expulsions, réclamations de sommes, etc.
 
-[Plus d'informations →](servicios)
+[Plus d'informations →](/servicios/civil)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Travail" text="Licenciements, réclamations de sommes, incapacité permanente, etc." >}}
 ### Droit du travail
 
 Conseils et défense dans les questions de travail individuelles et face à la Sécurité sociale : licenciements, réclamations de sommes, procédures d'incapacité permanente, etc.
 
-[Plus d'informations →](servicios)
+[Plus d'informations →](/servicios/laboral)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Administratif" text="Devant l'Administration et en voie contentieuse administrative." >}}
 ### Droit administratif
 
 Conseils et défense devant l'Administration et en voie judiciaire devant la juridiction contentieuse administrative.
 
-[Plus d'informations →](servicios)
+[Plus d'informations →](/servicios/administrativo)
   {{< /qa/split-item >}}
 {{< /qa/split >}}
 

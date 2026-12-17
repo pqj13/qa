@@ -29,7 +29,7 @@ Consiste en defraudar a la Hacienda estatal, autonómica o local mediante conduc
 
 ### Penas aplicables
 
-* **Tipo básico (art. 305.1):** Prisión de 1 a 5 años y multa de hasta el sextuplo de la cuota defraudada.
+* **Tipo básico (art. 305.1):** Prisión de 1 a 5 años y multa de hasta el séxtuplo de la cuota defraudada.
 
 * **Tipo agravado (art. 305 bis):** Prisión de 2 a 6 años cuando se utilicen estructuras organizadas, concurra una situación de especial gravedad o trascendencia, la cuantía supere los 600.000 euros o se cometa el delito a través de paraísos fiscales.
 

@@ -2,7 +2,10 @@
      relativas al idioma actual ("contacto" → "/en/contacto/"). */ -}}
 {{- $link := . | default "" -}}
 {{- $out := "" -}}
-{{- if or (hasPrefix $link "http") (hasPrefix $link "tel:") (hasPrefix $link "mailto:") (hasPrefix $link "#") -}}
+{{- if or (hasPrefix $link "tel:") (hasPrefix $link "mailto:") -}}
+  {{- /* safeURL: si no, Go cambia "tel:" por "#ZgotmplZ" por seguridad */ -}}
+  {{- $out = $link | safeURL -}}
+{{- else if or (hasPrefix $link "http") (hasPrefix $link "#") -}}
   {{- $out = $link -}}
 {{- else -}}
   {{- $out = strings.TrimPrefix "/" $link | relLangURL -}}

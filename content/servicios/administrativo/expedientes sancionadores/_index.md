@@ -12,7 +12,7 @@ cascade:
 ---
 <br class="hx:sm:block hx:hidden" />
 {{< hextra/hero-subtitle >}}
-En Quintana Abogados prestamos asesoramiento jurídico integral en toda clase de expedientes sancionadoress para la mejor defensa de sus intereses.  
+En Quintana Abogados prestamos asesoramiento jurídico integral en toda clase de expedientes sancionadores para la mejor defensa de sus intereses.  
 {{< /hextra/hero-subtitle >}}
 
 {{< callout type="error" icon="arrow-circle-right">}} [Contacte con nosotros](/contacto)

@@ -12,7 +12,7 @@ cascade:
 ---
 <br class="hx:sm:block hx:hidden" />
 {{< hextra/hero-subtitle >}}
-En Quintana Abogados prestamos asesoramiento jurídico integral para la prsentación de alegaciones en expedientes administrativos para la mejor defensa de sus intereses.  
+En Quintana Abogados prestamos asesoramiento jurídico integral para la presentación de alegaciones en expedientes administrativos para la mejor defensa de sus intereses.  
 {{< /hextra/hero-subtitle >}}
 
 {{< callout type="error" icon="arrow-circle-right">}} [Contacte con nosotros](/contacto)
@@ -24,7 +24,7 @@ En Quintana Abogados prestamos asesoramiento jurídico integral para la prsentac
 
 La presentación de alegaciones es el trámite mediante el cual un ciudadano, empresa o profesional puede responder formalmente a un requerimiento o expediente iniciado por la Administración. A través de este escrito se exponen hechos, argumentos jurídicos y se presentan documentos ante la Administración.
 
-Es un paso clave dentro de cualquier procedimiento administrativo ya que permiteal ciudadano ser escuchado, aportar pruebas y defender los propios derechos antes de que la Administración adopte una decisión que pueda perjudicarlo.
+Es un paso clave dentro de cualquier procedimiento administrativo ya que permite al ciudadano ser escuchado, aportar pruebas y defender los propios derechos antes de que la Administración adopte una decisión que pueda perjudicarlo.
 
 ### Información esencial
 

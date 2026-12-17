@@ -12,7 +12,7 @@ cascade:
 ---
 <br class="hx:sm:block hx:hidden" />
 {{< hextra/hero-subtitle >}}
-En Quintana Abogados prestamos asesoramiento jurídico integral en procedimientos de reclamación por impgago, ofreciendo una asistencia rigurosa para la mejor defensa de sus intereses.
+En Quintana Abogados prestamos asesoramiento jurídico integral en procedimientos de reclamación por impago, ofreciendo una asistencia rigurosa para la mejor defensa de sus intereses.
 {{< /hextra/hero-subtitle >}}
 
 {{< callout type="error" icon="arrow-circle-right">}} [Contacte con nosotros](/contacto)
@@ -28,7 +28,7 @@ El éxito del proceso depende de acreditar la existencia de la deuda y demostrar
 
 También resulta imprescindible efectuar un requerimiento previo de pago para facilitar una solución extrajudicial.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

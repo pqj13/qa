@@ -13,19 +13,19 @@ breadcrumbs: true
 <div class="qa-spacer"></div>
 
 {{< qa/steps numbered="false" layout="line" >}}
-  {{< qa/step title="Criminel" >}}
+  {{< qa/step title="Criminel" link="servicios/penal" more="Plus d'informations" >}}
   Défense, assistance et intervention dans tous les types de procédures pénales et contre tous types de crimes.
   {{< /qa/step >}}
-  {{< qa/step title="Famille" >}}
+  {{< qa/step title="Famille" link="servicios/familia" more="Plus d'informations" >}}
   Conseils et défense dans les affaires familiales: divorces, adoption de mesures concernant les enfants mineurs, pension alimentaire, etc.
   {{< /qa/step >}}
-  {{< qa/step title="Civil" >}}
+  {{< qa/step title="Civil" link="servicios/civil" more="Plus d'informations" >}}
   Conseils et défense dans d'autres affaires civiles: successions, baux, expulsions, réclamations de sommes, etc.
   {{< /qa/step >}}
-  {{< qa/step title="Travail" >}}
+  {{< qa/step title="Travail" link="servicios/laboral" more="Plus d'informations" >}}
   Conseils et défense dans les questions de travail individuelles et face à la Sécurité Sociales: licenciements, réclamations de sommes, procédures d'incapacité permanente, etc.
   {{< /qa/step >}}
-  {{< qa/step title="Administratif" >}}
+  {{< qa/step title="Administratif" link="servicios/administrativo" more="Plus d'informations" >}}
   Conseils et défense devant l'Administration et en voie judiciaire.
   {{< /qa/step >}}
 {{< /qa/steps >}}

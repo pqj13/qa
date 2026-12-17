@@ -30,7 +30,7 @@ La impugnación de un testamento es el proceso judicial destinado a obtener la n
 
 Suele requerir informes médicos, testificales y otros medios probatorios que acrediten la existencia del vicio alegado. El tribunal analiza las circunstancias del otorgamiento y valora si la voluntad del testador fue expresada libremente y conforme a Derecho. El resultado puede implicar la anulación del testamento o la restitución de derechos vulnerados.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

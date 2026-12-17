@@ -26,7 +26,7 @@ Un incumplimiento contractual se produce cuando una de las partes no cumple las 
 
 Estos procedimientos exigen un análisis detallado del contrato, de la conducta de cada parte y de las pruebas disponibles. La resolución contractual es una medida drástica que debe fundamentarse adecuadamente para evitar nulidades o reclamaciones contrapuestas. Contar con asesoramiento jurídico especializado permite determinar la estrategia más adecuada —negociada o judicial— y proteger los intereses económicos del cliente.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

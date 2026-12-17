@@ -28,7 +28,7 @@ Tras la presentación de la demanda, el juzgado requiere al deudor para que pagu
 
 Para presentar un monitorio resulta necesario aportar documentación que acredite la existencia de la deuda o el crédito: facturas, contratos, correos, certificaciones, etc. Si el deudor no contesta a la demanda, la deuda se convierte automáticamente en título ejecutivo. Si se opone, el procedimiento continúa por los trámites del juicio verbal u ordinario según la cuantía.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

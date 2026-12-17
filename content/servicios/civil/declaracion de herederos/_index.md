@@ -26,7 +26,7 @@ La declaración de herederos es el trámite que determina quiénes son los suces
 
 Requiere recopilar documentación como certificados de defunción, últimas voluntades y vínculos familiares. El notario o juez analiza la información y declara quiénes son los llamados a la herencia. Este paso es imprescindible para poder aceptar la herencia, liquidar impuestos y realizar la partición de bienes.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

@@ -26,7 +26,7 @@ El desahucio por vencimiento contractual procede cuando el contrato de arrendami
 
 Este procedimiento garantiza al propietario la recuperación efectiva de la posesión del inmueble. Para evitar nulidades o retrasos, es indispensable que la voluntad de no renovar el contrato se haya comunicado en tiempo y forma, conforme exige la LAU o el contrato. La demanda o la oposición deben sustentarse en un análisis detallado del historial contractual, lo que convierte la asistencia profesional en un elemento determinante.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

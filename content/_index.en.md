@@ -41,35 +41,35 @@ Assistance and intervention in all types of criminal proceedings and defense aga
 
 Assistance to detainees at police stations and before the Duty Court.
 
-[More information →](servicios)
+[More information →](/servicios/penal)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Family" text="Divorces, measures regarding minor children, alimony, etc." >}}
 ### Family Law
 
 Advice and defense in family matters: divorces, adoption of measures regarding minor children, alimony, etc.
 
-[More information →](servicios)
+[More information →](/servicios/familia)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Civil" text="Inheritances, leases, evictions, claims for amounts, etc." >}}
 ### Civil Law
 
 Advice and defense in other civil matters: inheritances, leases, evictions, claims for amounts, etc.
 
-[More information →](servicios)
+[More information →](/servicios/civil)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Labor" text="Dismissals, claims for amounts, permanent disability, etc." >}}
 ### Labor Law
 
 Advice and defense in individual labor matters and before Social Security: dismissals, claims for amounts, permanent disability procedures, etc.
 
-[More information →](servicios)
+[More information →](/servicios/laboral)
   {{< /qa/split-item >}}
   {{< qa/split-item title="Administrative" text="Before the Administration and in administrative court proceedings." >}}
 ### Administrative Law
 
 Advice and defense before the Administration and in judicial proceedings in the Administrative Jurisdiction.
 
-[More information →](servicios)
+[More information →](/servicios/administrativo)
   {{< /qa/split-item >}}
 {{< /qa/split >}}
 

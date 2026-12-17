@@ -28,7 +28,7 @@ Puede darse en casos de despidos disciplinarios no acreditados, en despidos sin 
 
 La procedencia o improcedencia del despido no depende de la voluntad ni de la intención del empresario, sino de la suficiencia de la causa y del cumplimiento de la ley.
 
-### Información esencial sobre el despido disciplinario
+### Información esencial sobre el despido improcedente
 
 Una vez declarado improcedente, el empresario debe elegir entre readmitir al trabajador o indemnizarlo. Las indemnizaciones se calculan según la antigüedad y tipo de contrato. 
 

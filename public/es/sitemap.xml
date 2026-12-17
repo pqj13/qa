@@ -3,8 +3,38 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/servicios/penal/abandono-de-familia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/abandono-de-familia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/abandono-de-familia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/abandono-de-familia/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/"
+                />
   </url><url>
     <loc>http://localhost:1313/abogados/</loc>
     <xhtml:link
@@ -41,24 +71,174 @@
                 />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/agresiones-sexuales/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/agresiones-sexuales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/agresiones-sexuales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/agresiones-sexuales/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/alegaciones-expedientes-administrativos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/alegaciones-expedientes-administrativos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/alegaciones-expedientes-administrativos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/alegaciones-expedientes-administrativos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/alimentos-y-gastos-extraordinarios/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/alimentos-y-gastos-extraordinarios/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/alimentos-y-gastos-extraordinarios/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/alimentos-y-gastos-extraordinarios/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/apelacion-y-ejecucion-sentencias/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/apelacion-y-ejecucion-sentencias/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/apelacion-y-ejecucion-sentencias/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/apelacion-y-ejecucion-sentencias/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/apropiacion-indebida/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/apropiacion-indebida/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/apropiacion-indebida/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/apropiacion-indebida/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/atentado/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/atentado/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/atentado/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/atentado/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/blanqueo-de-capitales/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/blanqueo-de-capitales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/blanqueo-de-capitales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/blanqueo-de-capitales/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/caidas-y-accidentes-via-publica/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/caidas-y-accidentes-via-publica/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/caidas-y-accidentes-via-publica/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/caidas-y-accidentes-via-publica/"
+                />
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
     <xhtml:link
@@ -78,18 +258,123 @@
                 />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/clausulas-abusivas/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/clausulas-abusivas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/clausulas-abusivas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/clausulas-abusivas/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/coacciones/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/coacciones/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/coacciones/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/coacciones/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/cohecho/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/cohecho/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/cohecho/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/cohecho/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/regimen-de-comunicaciones-y-visitas/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/regimen-de-comunicaciones-y-visitas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/regimen-de-comunicaciones-y-visitas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/regimen-de-comunicaciones-y-visitas/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/conduccion-bajo-influencia-alcohol-o-drogas/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/conduccion-bajo-influencia-alcohol-o-drogas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/conduccion-bajo-influencia-alcohol-o-drogas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/conduccion-bajo-influencia-alcohol-o-drogas/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/conduccion-temeraria/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/conduccion-temeraria/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/conduccion-temeraria/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/conduccion-temeraria/"
+                />
   </url><url>
     <loc>http://localhost:1313/contacto/</loc>
     <xhtml:link
@@ -109,6 +394,21 @@
                 />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/contratos-de-arrendamiento/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/contratos-de-arrendamiento/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/contratos-de-arrendamiento/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/contratos-de-arrendamiento/"
+                />
   </url><url>
     <loc>http://localhost:1313/cookies_y_privacidad/</loc>
     <xhtml:link
@@ -128,140 +428,1160 @@
                 />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/danos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/danos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/danos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/danos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/reclamaciones-danos-servicios-publicos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/reclamaciones-danos-servicios-publicos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/reclamaciones-danos-servicios-publicos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/reclamaciones-danos-servicios-publicos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/danos-y-perjuicios/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/danos-y-perjuicios/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/danos-y-perjuicios/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/danos-y-perjuicios/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/declaracion-de-herederos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/declaracion-de-herederos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/declaracion-de-herederos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/declaracion-de-herederos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/delitos-contra-los-derechos-de-los-trabajadores-extranjeros/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/delitos-contra-los-derechos-de-los-trabajadores-extranjeros/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/delitos-contra-los-derechos-de-los-trabajadores-extranjeros/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/delitos-contra-los-derechos-de-los-trabajadores-extranjeros/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/delitos-sexuales-contra-menores/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/delitos-sexuales-contra-menores/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/delitos-sexuales-contra-menores/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/delitos-sexuales-contra-menores/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/denegacion-autorizaciones-extranjeria/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/denegacion-autorizaciones-extranjeria/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/denegacion-autorizaciones-extranjeria/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/denegacion-autorizaciones-extranjeria/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/denegacion-de-auxilio/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/denegacion-de-auxilio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/denegacion-de-auxilio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/denegacion-de-auxilio/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/propiedad-y-derechos-reales/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/propiedad-y-derechos-reales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/propiedad-y-derechos-reales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/propiedad-y-derechos-reales/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/desahucio-por-impago-de-rentas/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/desahucio-por-impago-de-rentas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/desahucio-por-impago-de-rentas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/desahucio-por-impago-de-rentas/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/desahucio-por-vencimiento-contractual/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/desahucio-por-vencimiento-contractual/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/desahucio-por-vencimiento-contractual/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/desahucio-por-vencimiento-contractual/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/desobediencia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/desobediencia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/desobediencia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/desobediencia/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/desordenes-publicos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/desordenes-publicos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/desordenes-publicos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/desordenes-publicos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/despido-colectivo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/despido-colectivo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/despido-colectivo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/despido-colectivo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/despido-disciplinario/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/despido-disciplinario/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/despido-disciplinario/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/despido-disciplinario/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/despido-improcedente/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/despido-improcedente/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/despido-improcedente/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/despido-improcedente/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/despido-nulo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/despido-nulo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/despido-nulo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/despido-nulo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/despido-objetivo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/despido-objetivo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/despido-objetivo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/despido-objetivo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/detencion-ilegal-y-secuestro/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/detencion-ilegal-y-secuestro/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/detencion-ilegal-y-secuestro/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/detencion-ilegal-y-secuestro/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/divorcio-contencioso/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/divorcio-contencioso/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/divorcio-contencioso/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/divorcio-contencioso/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/divorcio-de-mutuo-acuerdo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/divorcio-de-mutuo-acuerdo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/divorcio-de-mutuo-acuerdo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/divorcio-de-mutuo-acuerdo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/encubrimiento/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/encubrimiento/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/encubrimiento/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/encubrimiento/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/estafa/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/estafa/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/estafa/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/estafa/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/expedientes-sancionadores/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/expedientes-sancionadores/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/expedientes-sancionadores/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/expedientes-sancionadores/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/explotacion-laboral/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/explotacion-laboral/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/explotacion-laboral/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/explotacion-laboral/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/expulsion-y-devolucion-extranjeros/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/expulsion-y-devolucion-extranjeros/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/expulsion-y-devolucion-extranjeros/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/expulsion-y-devolucion-extranjeros/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/extorsion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/extorsion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/extorsion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/extorsion/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/falso-testimonio/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/falso-testimonio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/falso-testimonio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/falso-testimonio/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/fraude-a-la-seguridad-social/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/fraude-a-la-seguridad-social/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/fraude-a-la-seguridad-social/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/fraude-a-la-seguridad-social/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/fraude-fiscal/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/fraude-fiscal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/fraude-fiscal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/fraude-fiscal/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/fraudes-y-exacciones-ilegales/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/fraudes-y-exacciones-ilegales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/fraudes-y-exacciones-ilegales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/fraudes-y-exacciones-ilegales/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/gran-invalidez/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/gran-invalidez/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/gran-invalidez/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/gran-invalidez/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/guarda-y-custodia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/guarda-y-custodia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/guarda-y-custodia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/guarda-y-custodia/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/homicidio-y-asesinato/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/homicidio-y-asesinato/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/homicidio-y-asesinato/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/homicidio-y-asesinato/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/horas-extraordinarias/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/horas-extraordinarias/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/horas-extraordinarias/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/horas-extraordinarias/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/hurto/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/hurto/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/hurto/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/hurto/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/impugnacion-de-testamento/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/impugnacion-de-testamento/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/impugnacion-de-testamento/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/impugnacion-de-testamento/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/incapacidad-permanente-absoluta/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/incapacidad-permanente-absoluta/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/incapacidad-permanente-absoluta/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/incapacidad-permanente-absoluta/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/incapacidad-permanente-parcial/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/incapacidad-permanente-parcial/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/incapacidad-permanente-parcial/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/incapacidad-permanente-parcial/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/incapacidad-permanente-total/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/incapacidad-permanente-total/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/incapacidad-permanente-total/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/incapacidad-permanente-total/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/incapacidad-temporal/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/incapacidad-temporal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/incapacidad-temporal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/incapacidad-temporal/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/incendio/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/incendio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/incendio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/incendio/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/incumplimientos-contractuales-y-resolucion-de-contratos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/incumplimientos-contractuales-y-resolucion-de-contratos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/incumplimientos-contractuales-y-resolucion-de-contratos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/incumplimientos-contractuales-y-resolucion-de-contratos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/indemnizaciones-actuaciones-negligentes/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/indemnizaciones-actuaciones-negligentes/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/indemnizaciones-actuaciones-negligentes/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/indemnizaciones-actuaciones-negligentes/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/insolvencia-punible/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/insolvencia-punible/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/insolvencia-punible/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/insolvencia-punible/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/lesiones/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/lesiones/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/lesiones/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/lesiones/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/malversacion-de-caudales-publicos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/malversacion-de-caudales-publicos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/malversacion-de-caudales-publicos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/malversacion-de-caudales-publicos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/medidas-cautelares/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/medidas-cautelares/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/medidas-cautelares/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/medidas-cautelares/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/medidas-de-apoyo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/medidas-de-apoyo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/medidas-de-apoyo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/medidas-de-apoyo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/medidas-provisionales/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/medidas-provisionales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/medidas-provisionales/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/medidas-provisionales/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/familia/modificacion-o-extincion-de-pension-alimenticia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/familia/modificacion-o-extincion-de-pension-alimenticia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/familia/modificacion-o-extincion-de-pension-alimenticia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/familia/modificacion-o-extincion-de-pension-alimenticia/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/monitorio/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/monitorio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/monitorio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/monitorio/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/multas-de-trafico/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/multas-de-trafico/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/multas-de-trafico/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/multas-de-trafico/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/prevaricacion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/prevaricacion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/prevaricacion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/prevaricacion/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/prostitucion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/prostitucion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/prostitucion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/prostitucion/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/quebrantamiento-de-condena/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/quebrantamiento-de-condena/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/quebrantamiento-de-condena/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/quebrantamiento-de-condena/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/reclamaciones-a-bancos-y-aseguradoras/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/reclamaciones-a-bancos-y-aseguradoras/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/reclamaciones-a-bancos-y-aseguradoras/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/reclamaciones-a-bancos-y-aseguradoras/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/reclamaciones-por-impago/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/reclamaciones-por-impago/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/reclamaciones-por-impago/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/reclamaciones-por-impago/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/recurso-contencioso-administrativo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/recurso-contencioso-administrativo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/recurso-contencioso-administrativo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/recurso-contencioso-administrativo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/recurso-de-alzada/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/recurso-de-alzada/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/recurso-de-alzada/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/recurso-de-alzada/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/recurso-de-reposicion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/recurso-de-reposicion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/recurso-de-reposicion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/recurso-de-reposicion/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/administrativo/recurso-extraordinario-de-revision/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/administrativo/recurso-extraordinario-de-revision/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/administrativo/recurso-extraordinario-de-revision/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/administrativo/recurso-extraordinario-de-revision/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/redaccion-y-revision-de-contratos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/redaccion-y-revision-de-contratos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/redaccion-y-revision-de-contratos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/redaccion-y-revision-de-contratos/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/resistencia-o-desobediencia-grave/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/resistencia-o-desobediencia-grave/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/resistencia-o-desobediencia-grave/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/resistencia-o-desobediencia-grave/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/responsabilidad-extracontractual/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/responsabilidad-extracontractual/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/responsabilidad-extracontractual/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/responsabilidad-extracontractual/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/robo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/robo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/robo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/robo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/laboral/salarios-impagados/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/laboral/salarios-impagados/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/laboral/salarios-impagados/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/laboral/salarios-impagados/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/</loc>
     <xhtml:link
@@ -281,6 +1601,21 @@
                 />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/sustraccion-de-menores/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/sustraccion-de-menores/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/sustraccion-de-menores/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/sustraccion-de-menores/"
+                />
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
     <xhtml:link
@@ -300,15 +1635,105 @@
                 />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/terrorismo/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/terrorismo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/terrorismo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/terrorismo/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/torturas-y-tratos-degradantes/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/torturas-y-tratos-degradantes/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/torturas-y-tratos-degradantes/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/torturas-y-tratos-degradantes/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/trafico-de-drogas/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/trafico-de-drogas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/trafico-de-drogas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/trafico-de-drogas/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/trafico-de-influencias/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/trafico-de-influencias/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/trafico-de-influencias/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/trafico-de-influencias/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/penal/trafico-ilegal-de-mano-de-obra/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/penal/trafico-ilegal-de-mano-de-obra/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/penal/trafico-ilegal-de-mano-de-obra/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/penal/trafico-ilegal-de-mano-de-obra/"
+                />
   </url><url>
     <loc>http://localhost:1313/servicios/civil/vicios-ocultos/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/servicios/civil/vicios-ocultos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/servicios/civil/vicios-ocultos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="http://localhost:1313/servicios/civil/vicios-ocultos/"
+                />
   </url>
 </urlset>

@@ -26,9 +26,9 @@ Los vicios ocultos son defectos graves en un bien —generalmente una vivienda o
 
 Las reclamaciones por vicios ocultos requieren peritajes, análisis documental y una valoración jurídica rigurosa para determinar la responsabilidad del vendedor. 
 
-Actuar con rapidez es esencial, ya que la ley fija plazos breves para ejercitar estas acciones. Contar con asistencia técnica permite articular una estrategia eficaz, bien seacon el fin de llegar a un acuerdo extrajudicial o para acudir a la vía judicial con garantías.
+Actuar con rapidez es esencial, ya que la ley fija plazos breves para ejercitar estas acciones. Contar con asistencia técnica permite articular una estrategia eficaz, bien sea con el fin de llegar a un acuerdo extrajudicial o para acudir a la vía judicial con garantías.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

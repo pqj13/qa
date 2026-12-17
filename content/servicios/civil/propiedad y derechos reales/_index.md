@@ -24,7 +24,7 @@ En Quintana Abogados prestamos asesoramiento jurídico integral en procedimiento
 
 Los procedimientos sobre derechos reales son acciones judiciales destinadas a proteger o recuperar la titularidad, la posesión o los derechos que recaen sobre un bien, mueble o inmueble. Incluyen demandas para recuperar una propiedad, fijar límites entre fincas, exigir o negar servidumbres, o aclarar y defender derechos como el usufructo, el uso o la habitación.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

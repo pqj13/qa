@@ -28,7 +28,7 @@ La nulidad de estas cláusulas permite recuperar cantidades pagadas indebidament
 
 Una vez declarada la nulidad, se abre la puerta a la restitución íntegra de las cantidades indebidamente abonadas, en muchos casos con intereses desde la fecha del pago. La estrategia procesal debe ser precisa, ya que las entidades suelen oponerse alegando prescripción, caducidad o falta de transparencia por parte del consumidor. La asistencia técnica resulta fundamental para poder identificar estos riesgos y elaborar una reclamación sólida y bien fundamentada.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

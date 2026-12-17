@@ -26,7 +26,7 @@ El desahucio por impago es el procedimiento judicial mediante el cual el propiet
 
 El propietario debe acreditar el impago mediante recibos o certificaciones y, en su caso, haber realizado el requerimiento previo cuando la ley lo exige. El procedimiento permite la enervación en determinados casos, así como una ejecución rápida del lanzamiento si el arrendatario no desaloja voluntariamente.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

@@ -26,7 +26,7 @@ El recurso de alzada es el mecanismo ordinario para impugnar resoluciones o acto
 
 Se interpone ante el órgano superior jerárquico de aquel que dictó la resolución para que revise si se ha aplicado correctamente la ley y si la decisión es ajustada a Derecho.
 
-Es un recurso muy habitual en procedimientos municipales, autonómicos y estatales y constituye un paso previo necesario antes de acudir a la jurisdicción Contencioso-Administrativa..
+Es un recurso muy habitual en procedimientos municipales, autonómicos y estatales y constituye un paso previo necesario antes de acudir a la jurisdicción Contencioso-Administrativa.
 
 ### Información esencial
 
@@ -37,7 +37,7 @@ Puntos esenciales sobre el recurso de alzada:
 * Permite revisar tanto cuestiones de hecho como de derecho.
 * Debe fundamentarse de forma técnica y acompañar la documentación pertinente.
 * Su interposición es obligatoria cuando la resolución impugnada no pone fin a la vía administrativa.
-* Un recurso bien fundamentado del recurso puede resolver el conflicto sin necesidad de acudir a la vía judicial.
+* Un recurso bien fundamentado puede resolver el conflicto sin necesidad de acudir a la vía judicial.
 
 
 ### Nuestro servicio de Derecho Administrativo en Burgos

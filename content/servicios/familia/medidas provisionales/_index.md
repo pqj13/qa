@@ -34,7 +34,7 @@ Las medidas provisionales se adoptan cuando la urgencia de la situación así lo
 * La capacidad económica de cada parte.
 * La convivencia en el domicilio familiar.
 * La existencia de conflictos o situaciones de riesgo.
-* Cualquier otra circunstancia que pueda afectar al bienestar de los menoroes
+* Cualquier otra circunstancia que pueda afectar al bienestar de los menores
 
 Como su propio nombre indica, su duración es temporal: estarán vigentes hasta que se establezcan las medidas definitivas mediante sentencia. Sin embargo, en la práctica, suelen marcar el rumbo del procedimiento, por lo que contar con asesoramiento especializado desde el primer momento es esencial.
 

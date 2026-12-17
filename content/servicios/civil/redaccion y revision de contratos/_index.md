@@ -28,7 +28,7 @@ Un contrato bien elaborado previene conflictos y aporta estabilidad a las relaci
 
 Una revisión profesional detecta riesgos, desequilibrios o lagunas que pueden generar futuros litigios. Adaptar el contrato a la normativa vigente y a la situación particular de cada cliente resulta fundamental para garantizar su eficacia.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

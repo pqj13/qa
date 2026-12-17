@@ -12,7 +12,7 @@ cascade:
 ---
 <br class="hx:sm:block hx:hidden" />
 {{< hextra/hero-subtitle >}}
-En Quintana Abogados prestamos asesoramiento jurídico integral en delitos de abandono de familia, ofreciendo defensa penal tanto a investigados como a víctimas.  
+En Quintana Abogados prestamos asesoramiento jurídico integral en delitos de prevaricación, ofreciendo defensa penal tanto a investigados como a víctimas.  
 {{< /hextra/hero-subtitle >}}
 
 {{< callout type="error" icon="arrow-circle-right">}} [Contacte con nosotros](/contacto)
@@ -20,7 +20,7 @@ En Quintana Abogados prestamos asesoramiento jurídico integral en delitos de ab
 
 ---
 
-### ¿Qué es el demlito de prevaricación?
+### ¿Qué es el delito de prevaricación?
 
 El artículo 404 del Código Penal castiga la prevaricación administrativa, que consiste en que una autoridad o funcionario dicte una resolución arbitraria en un asunto administrativo a sabiendas de su injusticia. También existen modalidades específicas como la prevaricación judicial y la prevaricación urbanística.
 

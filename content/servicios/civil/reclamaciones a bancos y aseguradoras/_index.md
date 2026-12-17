@@ -28,7 +28,7 @@ En muchas ocasiones, estas reclamaciones se basan en falta de transparencia, cl�
 
 Estos procedimientos requieren un estudio técnico profundo, ya que las entidades cuentan con departamentos especializados. La intervención profesional no solo aumenta significativamente las probabilidades de recuperación económica, sino que permite negociar o litigar con garantías, evitando renuncias precipitadas o acuerdos desfavorables.
 
-### Nuestro Nuestro servicio de Derecho Civil en Burgos
+### Nuestro servicio de Derecho Civil en Burgos
 
 En Quintana Abogados, despacho especializado en Derecho Civil en Burgos con una trayectoria de más de 40 años, ofrecemos un acompañamiento jurídico completo en la prevención y resolución de conflictos patrimoniales y personales. Nuestro servicio incluye:
 

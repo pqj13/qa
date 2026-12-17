@@ -12,7 +12,7 @@ cascade:
 ---
 <br class="hx:sm:block hx:hidden" />
 {{< hextra/hero-subtitle >}}
-En el ámbito del Derecho Derecho Administrativo prestamos servicios en las áreas que se indican a continuación, de modo no exhaustivo, junto con una breve explicación sobre cada una de ellas:
+En el ámbito del Derecho Administrativo prestamos servicios en las áreas que se indican a continuación, de modo no exhaustivo, junto con una breve explicación sobre cada una de ellas:
 {{< /hextra/hero-subtitle >}}
 
 **[{{< icon "arrow-circle-right" >}} Contacte con nosotros](/contacto)**

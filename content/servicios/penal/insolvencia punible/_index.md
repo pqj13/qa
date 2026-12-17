@@ -12,7 +12,7 @@ cascade:
 ---
 <br class="hx:sm:block hx:hidden" />
 {{< hextra/hero-subtitle >}}
-En Quintana Abogados prestamos asesoramiento jurídico integral en delitos de insolvencia punible , ofreciendo defensa penal tanto a investigados como a víctimas.  
+En Quintana Abogados prestamos asesoramiento jurídico integral en delitos de insolvencia punible, ofreciendo defensa penal tanto a investigados como a víctimas.  
 {{< /hextra/hero-subtitle >}}
 
 {{< callout type="error" icon="arrow-circle-right">}} [Contacte con nosotros](/contacto)

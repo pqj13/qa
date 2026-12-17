@@ -30,9 +30,9 @@ El objetivo de esta figura es garantizar que ningún trabajador pueda ser sancio
 
 La nulidad del despido está regulada en los artículos 53 y 55 del Estatuto de los Trabajadores y en la Ley Reguladora de la Jurisdicción Social. Un despido será nulo si:
 
-* **1. ** Vulnera derechos fundamentales o libertades públicas: p. ej.: Despido por motivos de origen étnico, religioso, ideológico, por edad, por orientación sexual, como represalia por denunciar a la empresa, por atentar contra la dignidad del trabajador, etc.
+* **1.** Vulnera derechos fundamentales o libertades públicas: p. ej.: Despido por motivos de origen étnico, religioso, ideológico, por edad, por orientación sexual, como represalia por denunciar a la empresa, por atentar contra la dignidad del trabajador, etc.
 
-* **2.** Se produce por causa de situaciones especialmente protegidas: p. ej: En situación de embarazo, de exdedencia por cuidado de hijos o familiares, etc. 
+* **2.** Se produce por causa de situaciones especialmente protegidas: p. ej: En situación de embarazo, de excedencia por cuidado de hijos o familiares, etc. 
 
 * **3.** Infracción grave del procedimiento en despidos colectivos: Cuando el ERE se tramita de forma irregular —sin negociación real, sin documentación suficiente o vulnerando derechos fundamentales de los trabajadores— el despido colectivo puede declararse nulo, lo que afecta a todas las extinciones incluidas.
 
